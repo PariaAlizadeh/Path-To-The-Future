@@ -200,10 +200,10 @@ Cisco Networking Academy.
 
 در نهایت، این نقشه راه یک چارچوب پیشنهادی است و با توجه به علاقه فرد، تخصص انتخابی و تغییرات بازار کار می‌تواند در طول زمان اصلاح و تکمیل شود.
 
-## منابع
+## منابع (References)
 
-- The Future of Jobs Report 2027.
+1. مجمع جهانی اقتصاد. (۲۰۲۷). *The Future of Jobs Report 2027* (صفحات ۷۹ تا ۱۰۰).
 
-- The Future of Jobs Report 2025.
+2. مجمع جهانی اقتصاد. (۲۰۲۵). *The Future of Jobs Report 2025* (صفحات ۴۹ تا ۶۴).
 
-- A New Future of Work: The Race to Deploy AI and Raise Skills in Europe and Beyond.
+3. مؤسسه جهانی مک‌کنزی. (۲۰۲۴). *A New Future of Work: The Race to Deploy AI and Raise Skills in Europe and Beyond* (صفحات ۴۴ تا ۵۹).
